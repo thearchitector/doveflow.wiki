@@ -5,6 +5,6 @@
 - The parent-child relationship is synchronous, but the sibling-sibling relationship is parallel.
 - Implicit definition of chain link size (the output node doesn't need to be told how many inlets to expect)
 - Storages for processors in the chain with:
-  - private, dependant, and shared contexts: private contexts are only accessible to the current processor. dependant contexts are accessible to the current processor and can be modified by upstream processors. shared contexts can be accessed by the whole stream.
-  - private and dependant contexts are unique to every processor.
-  - shared contexts must be atomic (thread-safe) as they can be written/read by parallel processors.
+  - private, dependent, and global contexts: private contexts are only accessible to the current processor. dependent contexts are accessible to the current processor and can be modified by upstream processors. global contexts can be accessed by the whole stream.
+  - private and dependent contexts are unique to every processor.
+  - global contexts must be atomic (thread-safe) as they can be written/read by parallel processors.
